@@ -1,0 +1,14 @@
+{
+  "name": "makepost",
+  "description": "makepost for Claude Code: research, write and design TikTok carousels in your brand; review and schedule them in makepost.",
+  "owner": { "name": "makepost", "url": "https://makepost.live" },
+  "plugins": [
+    {
+      "name": "makepost",
+      "source": "./plugins/makepost",
+      "description": "Connects Claude Code to makepost and teaches it the carousel playbook.",
+      "category": "marketing",
+      "tags": ["tiktok", "carousels", "social media", "marketing"]
+    }
+  ]
+}

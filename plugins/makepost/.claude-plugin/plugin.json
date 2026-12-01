@@ -1,0 +1,31 @@
+{
+  "name": "makepost",
+  "displayName": "makepost",
+  "version": "1.0.0",
+  "description": "Make TikTok photo carousels in your brand with makepost: research, design, previews with automatic checks, drafts you approve, scheduled posts.",
+  "author": { "name": "makepost", "url": "https://makepost.live" },
+  "homepage": "https://makepost.live/guide",
+  "keywords": ["tiktok", "carousels", "social media", "marketing"],
+  "userConfig": {
+    "api_token": {
+      "type": "string",
+      "title": "makepost API token",
+      "description": "Make one in makepost: Settings → Connector. It starts with mp_.",
+      "required": true,
+      "sensitive": true
+    },
+    "server": {
+      "type": "string",
+      "title": "makepost address",
+      "description": "Leave as it is unless makepost told you otherwise.",
+      "default": "https://makepost-mcp.makepostlive.workers.dev"
+    }
+  },
+  "mcpServers": {
+    "makepost": {
+      "type": "http",
+      "url": "${user_config.server}/api/mcp",
+      "headers": { "Authorization": "Bearer ${user_config.api_token}" }
+    }
+  }
+}
