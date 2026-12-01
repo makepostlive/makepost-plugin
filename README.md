@@ -8,7 +8,7 @@ Connects [Claude Code](https://code.claude.com) to [makepost](https://makepost.l
 2. In Claude Code:
 
    ```
-   /plugin marketplace add Mr-Aaryan/makepost-plugin
+   /plugin marketplace add makepostlive/makepost-plugin
    /plugin install makepost@makepost
    ```
 
